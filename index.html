@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Golf Field Manager — Gestión completa de campo de golf">
+  <meta name="theme-color" content="#2d7a3a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>⛳ Golf Manager</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="app">
+  <!-- ── Contenido principal ── -->
+  <main id="content" role="main" aria-live="polite">
+    <!-- Renderizado por JS -->
+  </main>
+
+  <!-- ── Barra de navegación ── -->
+  <nav id="nav" role="navigation" aria-label="Navegación principal">
+    <!-- Renderizado por JS -->
+  </nav>
+</div>
+
+<!-- ── Modal global ── -->
+<div id="modal-overlay" class="hidden" role="dialog" aria-modal="true">
+  <div id="modal-box">
+    <div id="modal-title"></div>
+    <div id="modal-body"></div>
+    <div id="modal-footer">
+      <button id="modal-save"   class="btn btn-primary" style="flex:1">Guardar</button>
+      <button id="modal-cancel" class="btn btn-sm"      style="flex:0 0 auto">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── Scripts (orden importa) ── -->
+<script src="js/data.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
